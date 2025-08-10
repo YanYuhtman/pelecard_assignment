@@ -1,0 +1,5 @@
+<resources>
+    <dimen name="fab_margin">16dp</dimen>
+    <dimen name="receipt_title">30sp</dimen>
+    <dimen name="receipt_content">20sp</dimen>
+</resources>
